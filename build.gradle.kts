@@ -1,8 +1,8 @@
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 
 plugins {
-    kotlin("jvm") version "2.2.21"
-    id("com.diffplug.spotless") version "8.1.0"
+    kotlin("jvm") version "2.5.0"
+    id("com.diffplug.spotless") version "8.12.0"
 }
 
 repositories {
@@ -43,7 +43,7 @@ tasks.test {
 
 dependencies {
     implementation(kotlin("reflect"))
-    implementation("org.jgrapht:jgrapht-core:1.5.2")
+    implementation("org.jgrapht:jgrapht-core:1.5.3")
     testImplementation(kotlin("test"))
 }
 
